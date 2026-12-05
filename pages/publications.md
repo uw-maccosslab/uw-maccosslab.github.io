@@ -10,20 +10,20 @@ View our complete publication list on [Google Scholar](https://scholar.google.co
 
 ## Publication Metrics
 
-- **Total Publications**: 349 (332 peer-reviewed + 17 preprints)
-- **Total Citations**: 58,397 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
+- **Total Publications**: 350 (333 peer-reviewed + 17 preprints)
+- **Total Citations**: 58,446 ([Google Scholar](https://scholar.google.com/citations?user=icweOB0AAAAJ&hl=en))
 - **h-index**: 107
-- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,629 citations)
+- **Most Cited Paper**: "Skyline: an open source document editor for creating and analyzing targeted proteomics experiments" (5,633 citations)
 
 ![Publication and Citation Metrics](../assets/images/publication-metrics.png)
 
-*Last updated: December 01, 2026 — 349 publications*
+*Last updated: December 04, 2026 — 350 publications*
 
 ## Publications by Year
 
 <div class="publications-container">
 <div class="year-navigation">
-<button class="year-button active" onclick="showYear(event, '2026')">2026 (26)</button>
+<button class="year-button active" onclick="showYear(event, '2026')">2026 (27)</button>
 <button class="year-button" onclick="showYear(event, '2025')">2025 (22)</button>
 <button class="year-button" onclick="showYear(event, '2024')">2024 (13)</button>
 <button class="year-button" onclick="showYear(event, '2023')">2023 (19)</button>
@@ -57,6 +57,11 @@ View our complete publication list on [Google Scholar](https://scholar.google.co
 <div id="year-2026" class="year-content active" markdown="1">
 
 ### 2026
+
+**Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies**
+Sniezek C, Plubell D, Vlajic K, Hoofnagle AN, Wu CC, Buckner JH, Schweppe DK, Speake C, MacCoss MJ
+*Journal of proteome research* 2026 Nov
+<a href="https://pubmed.ncbi.nlm.nih.gov/43125402/">PubMed<span class="visually-hidden"> for &#8220;Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies&#8221;</span></a> | <a href="https://doi.org/10.1021/acs.jproteome.6c00288">DOI<span class="visually-hidden"> for &#8220;Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies&#8221;</span></a>
 
 **Improving real-time search through deep learning-enhanced fragment ion indexing**
 Eng JK, Hoopmann MR, Schweppe DK, MacCoss MJ, Noble WS, Wen B
